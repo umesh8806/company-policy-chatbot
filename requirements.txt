@@ -1,0 +1,9 @@
+langchain
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+faiss-cpu
+transformers>=4.35.0
+accelerate
+sentence-transformers
+pypdf
